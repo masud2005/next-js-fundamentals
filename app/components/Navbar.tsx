@@ -20,6 +20,8 @@ const Navbar = () => {
                     <li><Link href="/services" className="hover:text-gray-900 transition-colors">Services</Link></li>
                     <li><Link href="/contact" className="hover:text-gray-900 transition-colors">Contact</Link></li>
                     <li><Link href="/dashboard" className="hover:text-gray-900 transition-colors">Dashboard</Link></li>
+                    <li><Link href="/image" className="hover:text-gray-900 transition-colors">Image</Link></li>
+                    <li><Link href="/products" className="hover:text-gray-900 transition-colors">Products</Link></li>
                 </ul>
 
                 {/* Search Input */}
@@ -55,6 +57,9 @@ const Navbar = () => {
                     <li><Link href="/about" className="hover:text-gray-900">About</Link></li>
                     <li><Link href="/services" className="hover:text-gray-900">Services</Link></li>
                     <li><Link href="/contact" className="hover:text-gray-900">Contact</Link></li>
+                    <li><Link href="/dashboard" className="hover:text-gray-900">Dashboard</Link></li>
+                    <li><Link href="/image" className="hover:text-gray-900">Image</Link></li>
+                    <li><Link href="/products" className="hover:text-gray-900">Products</Link></li>
                     <li>
                         <div className="flex items-center gap-2 border border-gray-200 rounded px-3 py-1.5 w-fit">
                             <svg className="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">

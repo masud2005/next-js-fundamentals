@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "slug": "wireless-headphones",
+      "price": 2500,
+      "discountPrice": 1999,
+      "category": "Electronics",
+      "brand": "Sony",
+      "stock": 25,
+      "rating": 4.5,
+      "reviews": 120,
+      "image": "https://cdn.pixabay.com/photo/2016/11/21/06/53/beautiful-natural-image-1844362_1280.jpg",
+      "description": "High quality wireless headphones with noise cancellation."
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "slug": "smart-watch",
+      "price": 3500,
+      "discountPrice": 2999,
+      "category": "Electronics",
+      "brand": "Apple",
+      "stock": 15,
+      "rating": 4.7,
+      "reviews": 200,
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552",
+      "description": "Smart watch with fitness tracking and notifications."
+    },
+    {
+      "id": 3,
+      "name": "Gaming Mouse",
+      "slug": "gaming-mouse",
+      "price": 1200,
+      "discountPrice": 999,
+      "category": "Accessories",
+      "brand": "Logitech",
+      "stock": 40,
+      "rating": 4.6,
+      "reviews": 180,
+      "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7",
+      "description": "RGB gaming mouse with high precision sensor."
+    },
+    {
+      "id": 4,
+      "name": "Bluetooth Speaker",
+      "slug": "bluetooth-speaker",
+      "price": 1800,
+      "discountPrice": 1500,
+      "category": "Electronics",
+      "brand": "JBL",
+      "stock": 30,
+      "rating": 4.4,
+      "reviews": 95,
+      "image": "https://cdn.pixabay.com/photo/2016/11/21/06/53/beautiful-natural-image-1844362_1280.jpg",
+      "description": "Portable speaker with powerful bass."
+    },
+    {
+      "id": 5,
+      "name": "Laptop Backpack",
+      "slug": "laptop-backpack",
+      "price": 900,
+      "discountPrice": 750,
+      "category": "Bags",
+      "brand": "HP",
+      "stock": 50,
+      "rating": 4.3,
+      "reviews": 70,
+      "image": "https://images.unsplash.com/photo-1581605405669-fcdf81165afa",
+      "description": "Stylish backpack with laptop compartment."
+    },
+    {
+      "id": 6,
+      "name": "Mechanical Keyboard",
+      "slug": "mechanical-keyboard",
+      "price": 3000,
+      "discountPrice": 2700,
+      "category": "Accessories",
+      "brand": "Corsair",
+      "stock": 20,
+      "rating": 4.8,
+      "reviews": 220,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+      "description": "Mechanical keyboard with RGB lighting."
+    }
+  ]
+}
